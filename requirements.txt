@@ -1,0 +1,4 @@
+Flask>=3.0
+# Optional, for BGE-M3 semantic mode (about 2 GB model download on first use):
+# sentence-transformers
+# Without it the app runs in clearly-labelled lexicon-fallback mode.
